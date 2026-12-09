@@ -2,9 +2,11 @@
 
 Evidence-based research and practical preparation for cases involving journalism, public expression, and related legal proceedings.
 
+**Project lead:** Olivia Song · [My project story](PROJECT_STORY.md)
+
 CaseLink connects case facts with documented historical actions, relevant legal provisions, and specific preparation tasks. It supports criminal and civil matters while keeping jurisdiction, procedural stage, source quality, and disclosure preferences explicit.
 
-[Live application](https://caselink-eight.vercel.app/new) · [Developer guide](caselink/README.md) · [Documentation](caselink/docs/README.md) · [Release status](caselink/docs/current-release.md)
+[My project story](PROJECT_STORY.md) · [Live application](https://caselink-eight.vercel.app/new) · [Developer guide](caselink/README.md) · [Documentation](caselink/docs/README.md) · [Release status](caselink/docs/current-release.md)
 
 ## What it does
 
@@ -22,7 +24,7 @@ CaseLink connects case facts with documented historical actions, relevant legal 
 Use Node.js 24 and npm. The application lives in the `caselink/` subdirectory.
 
 ```sh
-git clone https://github.com/HaoFengjbc/caselink.git
+git clone https://github.com/qinyunsong/caselink.git
 cd caselink/caselink
 npm ci
 cp .env.example .env.local
@@ -53,7 +55,7 @@ Search receives validated public categories and legal topics, rather than the ra
 
 ## Current baseline
 
-The initial GitHub publication uses the consolidated application baseline `2b4ff90`, followed by English repository documentation. All 20 local branch tips were ancestors of that baseline. Their merged history is retained on `main`; obsolete branch names are not needed to use the latest application.
+This portfolio copy retains the original commit history. The consolidated application baseline is `2b4ff90`, followed by English repository documentation and my project story. All 20 local branch tips were ancestors of that baseline. Their merged history is retained on `main`; obsolete branch names are not needed to use the latest application.
 
 The latest recorded application release reports 586 passing unit tests, two skipped tests, successful type checking and production build, 28 passing targeted local browser checks, and 13 passing production rule-mode browser checks. Six legacy `journey.spec.ts` failures remain documented. These are recorded release results, not a claim that every test was rerun during repository publication. See [release status and remaining gaps](caselink/docs/current-release.md).
 
