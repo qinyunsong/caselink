@@ -83,7 +83,7 @@ Treaty applicability, domestic legal effect, mechanism eligibility, and case-spe
 | `/resources` | International resources and local legal rules |
 | `/api/capabilities` | Public configuration and feature availability |
 
-The UI supports Chinese and English. Historical quotations and archived research retain their original language and review status.
+Historical quotations and archived research retain their original language and review status.
 
 ## PDF intake
 
