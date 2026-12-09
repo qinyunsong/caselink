@@ -2,7 +2,7 @@
 
 **Olivia Song · Project lead · Product design, full-stack development, testing, and demo**
 
-Case preparation can require people to piece together a case narrative, source documents, historical examples, and jurisdiction-specific rules. CaseLink is a bilingual research prototype that brings those materials into one workflow. A user can enter case facts, examine relevant issues and sources, and prepare working documents for review by a qualified local lawyer. The application supports research and preparation; it does not make legal decisions.
+Case preparation can require people to piece together a case narrative, source documents, historical examples, and jurisdiction-specific rules. CaseLink is a case research prototype that brings those materials into one workflow. A user can enter case facts, examine relevant issues and sources, and prepare working documents for review by a qualified local lawyer. The application supports research and preparation; it does not make legal decisions.
 
 ## What I led
 
