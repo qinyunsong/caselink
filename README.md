@@ -17,7 +17,7 @@ CaseLink connects case facts with documented historical actions, relevant legal 
 - **What's Next:** prepare three priority tasks, conditional paths, missing-material questions, and reasons to pause a path.
 - **Working documents:** preview, edit, and download a case timeline and material index, an issue–evidence–law matrix, and an internal brief for local counsel.
 - **Report history:** explicitly save reports in the current browser, preserve their original source snapshots, and export or delete them.
-- **Bilingual interface:** Chinese and English UI, with original-language evidence preserved.
+- **Source provenance:** preserve original-language evidence and show its review status.
 
 ## Run locally
 
